@@ -1,0 +1,807 @@
+{
+  "_readme": "Real learning links used by backend/seed_links.py. 'udemy' maps every skill in courses.csv to ONE specific Udemy course. verified=true: confirmed to exist via search. verified=false: widely known course, exact URL from memory - open it once to confirm; use `python seed.py --verified-only` to skip these. YouTube ids are validated via oEmbed at seed time.",
+  "udemy": {
+    "API Design": {
+      "url": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+      "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+      "verified": false
+    },
+    "AWS": {
+      "url": "https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/",
+      "title": "Ultimate AWS Certified Solutions Architect Associate",
+      "verified": false
+    },
+    "Android": {
+      "url": "https://www.udemy.com/course/android-kotlin-developer/",
+      "title": "Android Kotlin Developer Course",
+      "verified": false
+    },
+    "Angular": {
+      "url": "https://www.udemy.com/course/the-complete-guide-to-angular-2/",
+      "title": "Angular - The Complete Guide",
+      "verified": false
+    },
+    "Apache Spark": {
+      "url": "https://www.udemy.com/course/apache-spark-with-scala-hands-on-with-big-data/",
+      "title": "Apache Spark with Scala - Hands On with Big Data!",
+      "verified": false
+    },
+    "Azure": {
+      "url": "https://www.udemy.com/course/az-900-azure-fundamentals-exam-prep/",
+      "title": "Microsoft Azure Fundamentals (AZ-900)",
+      "verified": false
+    },
+    "Big Data": {
+      "url": "https://www.udemy.com/course/the-ultimate-hands-on-hadoop-tame-your-big-data/",
+      "title": "The Ultimate Hands-On Hadoop - Tame your Big Data!",
+      "verified": false
+    },
+    "Blockchain": {
+      "url": "https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/",
+      "title": "Ethereum and Solidity: The Complete Developer's Guide",
+      "verified": false
+    },
+    "C#": {
+      "url": "https://www.udemy.com/course/csharp-tutorial-for-beginners/",
+      "title": "C# Basics for Beginners: Learn C# Fundamentals by Coding",
+      "verified": false
+    },
+    "C++": {
+      "url": "https://www.udemy.com/course/beginning-c-plus-plus-programming/",
+      "title": "Beginning C++ Programming - From Beginner to Beyond",
+      "verified": false
+    },
+    "CI/CD": {
+      "url": "https://www.udemy.com/course/github-actions-the-complete-guide/",
+      "title": "GitHub Actions - The Complete Guide",
+      "verified": false
+    },
+    "Cloud": {
+      "url": "https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/",
+      "title": "Ultimate AWS Certified Solutions Architect Associate",
+      "verified": false
+    },
+    "Computer Vision": {
+      "url": "https://www.udemy.com/course/python-for-computer-vision-with-opencv-and-deep-learning/",
+      "title": "Python for Computer Vision with OpenCV and Deep Learning",
+      "verified": false
+    },
+    "DSA": {
+      "url": "https://www.udemy.com/course/master-the-coding-interview-data-structures-algorithms/",
+      "title": "Master the Coding Interview: Data Structures + Algorithms",
+      "verified": false
+    },
+    "Data Analysis": {
+      "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "verified": false
+    },
+    "Data Visualization": {
+      "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "verified": false
+    },
+    "Database Design": {
+      "url": "https://www.udemy.com/course/complete-sql-databases-bootcamp-zero-to-mastery/",
+      "title": "Complete SQL and Databases Bootcamp",
+      "verified": true
+    },
+    "Deep Learning": {
+      "url": "https://www.udemy.com/course/deeplearning/",
+      "title": "Deep Learning A-Z: Hands-On Artificial Neural Networks",
+      "verified": false
+    },
+    "DevOps": {
+      "url": "https://www.udemy.com/course/docker-mastery/",
+      "title": "Docker Mastery: with Kubernetes + Swarm",
+      "verified": false
+    },
+    "Django": {
+      "url": "https://www.udemy.com/course/python-django-the-practical-guide/",
+      "title": "Python Django - The Practical Guide",
+      "verified": false
+    },
+    "Docker": {
+      "url": "https://www.udemy.com/course/docker-kubernetes-the-practical-guide/",
+      "title": "Docker & Kubernetes: The Practical Guide",
+      "verified": false
+    },
+    "Ethical Hacking": {
+      "url": "https://www.udemy.com/course/learn-ethical-hacking-from-scratch/",
+      "title": "Learn Ethical Hacking From Scratch",
+      "verified": false
+    },
+    "Excel": {
+      "url": "https://www.udemy.com/course/microsoft-excel-2013-from-beginner-to-advanced-and-beyond/",
+      "title": "Microsoft Excel - Excel from Beginner to Advanced",
+      "verified": false
+    },
+    "Flask": {
+      "url": "https://www.udemy.com/course/python-and-flask-bootcamp-create-websites-using-flask/",
+      "title": "Python and Flask Framework Complete Course",
+      "verified": false
+    },
+    "Flutter": {
+      "url": "https://www.udemy.com/course/flutter-bootcamp-with-dart/",
+      "title": "The Complete Flutter Development Bootcamp with Dart",
+      "verified": false
+    },
+    "GCP": {
+      "url": "https://www.udemy.com/course/google-cloud-associate-cloud-engineer-exam-prep/",
+      "title": "Google Cloud Associate Cloud Engineer",
+      "verified": false
+    },
+    "Git": {
+      "url": "https://www.udemy.com/course/git-complete/",
+      "title": "Git Complete: The definitive, step-by-step guide to Git",
+      "verified": false
+    },
+    "Go": {
+      "url": "https://www.udemy.com/course/go-the-complete-developers-guide/",
+      "title": "Go: The Complete Developer's Guide (Golang)",
+      "verified": false
+    },
+    "GraphQL": {
+      "url": "https://www.udemy.com/course/graphql-bootcamp/",
+      "title": "The Modern GraphQL Bootcamp",
+      "verified": false
+    },
+    "HTML/CSS": {
+      "url": "https://www.udemy.com/course/build-responsive-real-world-websites-with-html-and-css/",
+      "title": "Build Responsive Real-World Websites with HTML and CSS",
+      "verified": false
+    },
+    "Java": {
+      "url": "https://www.udemy.com/course/java-the-complete-java-developer-course/",
+      "title": "Java Programming Masterclass / The Complete Java Developer Course",
+      "verified": false
+    },
+    "JavaScript": {
+      "url": "https://www.udemy.com/course/the-complete-javascript-course/",
+      "title": "The Complete JavaScript Course: From Zero to Expert!",
+      "verified": false
+    },
+    "Kotlin": {
+      "url": "https://www.udemy.com/course/kotlin-course/",
+      "title": "Kotlin Course",
+      "verified": false
+    },
+    "Kubernetes": {
+      "url": "https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/",
+      "title": "Certified Kubernetes Administrator (CKA) with Practice Tests",
+      "verified": false
+    },
+    "Linux": {
+      "url": "https://www.udemy.com/course/linux-mastery/",
+      "title": "Linux Mastery: Master the Linux Command Line in 11.5 Hours",
+      "verified": false
+    },
+    "Machine Learning": {
+      "url": "https://www.udemy.com/course/machinelearning/",
+      "title": "Machine Learning A-Z: AI, Python & R",
+      "verified": false
+    },
+    "Mobile": {
+      "url": "https://www.udemy.com/course/flutter-bootcamp-with-dart/",
+      "title": "The Complete Flutter Development Bootcamp with Dart",
+      "verified": false
+    },
+    "MongoDB": {
+      "url": "https://www.udemy.com/course/mongodb-the-complete-developers-guide/",
+      "title": "MongoDB - The Complete Developer's Guide",
+      "verified": false
+    },
+    "NLP": {
+      "url": "https://www.udemy.com/course/nlp-natural-language-processing-with-python/",
+      "title": "NLP - Natural Language Processing with Python",
+      "verified": false
+    },
+    "Networking": {
+      "url": "https://www.udemy.com/course/introduction-to-networking-for-complete-beginners/",
+      "title": "Introduction to Networking for Complete Beginners",
+      "verified": false
+    },
+    "NoSQL": {
+      "url": "https://www.udemy.com/course/mongodb-the-complete-developers-guide/",
+      "title": "MongoDB - The Complete Developer's Guide",
+      "verified": false
+    },
+    "Node.js": {
+      "url": "https://www.udemy.com/course/nodejs-the-complete-guide/",
+      "title": "NodeJS - The Complete Guide",
+      "verified": true
+    },
+    "NumPy": {
+      "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "verified": false
+    },
+    "Pandas": {
+      "url": "https://www.udemy.com/course/data-analysis-with-pandas-and-python/",
+      "title": "Data Analysis with Pandas and Python",
+      "verified": false
+    },
+    "PostgreSQL": {
+      "url": "https://www.udemy.com/course/sql-and-postgresql/",
+      "title": "SQL and PostgreSQL: The Complete Developer's Guide",
+      "verified": false
+    },
+    "Power BI": {
+      "url": "https://www.udemy.com/course/microsoft-power-bi-up-running-with-power-bi-desktop/",
+      "title": "Microsoft Power BI - Up & Running With Power BI Desktop",
+      "verified": false
+    },
+    "PyTorch": {
+      "url": "https://www.udemy.com/course/pytorch-for-deep-learning/",
+      "title": "PyTorch for Deep Learning Bootcamp",
+      "verified": false
+    },
+    "Python": {
+      "url": "https://www.udemy.com/course/complete-python-bootcamp-from-zero-to-hero-in-python/",
+      "title": "Complete Python Bootcamp: Go from Zero to Hero in Python 3",
+      "verified": true
+    },
+    "REST API": {
+      "url": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+      "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+      "verified": false
+    },
+    "React": {
+      "url": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/",
+      "title": "React - The Complete Guide",
+      "verified": false
+    },
+    "React Native": {
+      "url": "https://www.udemy.com/course/react-native-the-practical-guide/",
+      "title": "React Native - The Practical Guide",
+      "verified": false
+    },
+    "Rust": {
+      "url": "https://www.udemy.com/course/rust-programming-the-complete-developers-guide/",
+      "title": "Rust Programming: The Complete Developer's Guide",
+      "verified": false
+    },
+    "SQL": {
+      "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/",
+      "title": "The Complete SQL Bootcamp: Go from Zero to Hero",
+      "verified": true
+    },
+    "Scikit-learn": {
+      "url": "https://www.udemy.com/course/machinelearning/",
+      "title": "Machine Learning A-Z: AI, Python & R",
+      "verified": false
+    },
+    "Security": {
+      "url": "https://www.udemy.com/course/the-complete-cyber-security-course-hackers-exposed/",
+      "title": "The Complete Cyber Security Course: Hackers Exposed!",
+      "verified": false
+    },
+    "Statistics": {
+      "url": "https://www.udemy.com/course/statistics-for-data-science-and-business-analysis/",
+      "title": "Statistics for Data Science and Business Analysis",
+      "verified": false
+    },
+    "Swift": {
+      "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+      "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+      "verified": false
+    },
+    "System Design": {
+      "url": "https://www.udemy.com/course/software-architecture-and-design-of-modern-large-scale-systems/",
+      "title": "Software Architecture & Design of Modern Large Scale Systems",
+      "verified": false
+    },
+    "Tableau": {
+      "url": "https://www.udemy.com/course/tableau10/",
+      "title": "Tableau 2024 A-Z: Hands-On Tableau Training for Data Science",
+      "verified": false
+    },
+    "TensorFlow": {
+      "url": "https://www.udemy.com/course/complete-guide-to-tensorflow-for-deep-learning-with-python/",
+      "title": "Complete Guide to TensorFlow for Deep Learning with Python",
+      "verified": false
+    },
+    "TypeScript": {
+      "url": "https://www.udemy.com/course/understanding-typescript/",
+      "title": "Understanding TypeScript",
+      "verified": false
+    },
+    "UI/UX": {
+      "url": "https://www.udemy.com/course/user-experience-design-essentials-adobe-xd-ui-ux-design/",
+      "title": "User Experience Design Essentials - Adobe XD UI UX Design",
+      "verified": false
+    },
+    "Unity": {
+      "url": "https://www.udemy.com/course/unitycourse2/",
+      "title": "Complete C# Unity Game Developer 2D",
+      "verified": false
+    },
+    "Vue.js": {
+      "url": "https://www.udemy.com/course/vuejs-2-the-complete-guide/",
+      "title": "Vue - The Complete Guide",
+      "verified": false
+    },
+    "iOS": {
+      "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+      "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+      "verified": false
+    }
+  },
+  "youtube": [
+    {
+      "skill": "Python",
+      "video_id": "rfscVS0vtbw"
+    },
+    {
+      "skill": "Python",
+      "video_id": "_uQrJ0TkZlc"
+    },
+    {
+      "skill": "SQL",
+      "video_id": "HXV3zeQKqGY"
+    },
+    {
+      "skill": "JavaScript",
+      "video_id": "PkZNo7MFNFg"
+    },
+    {
+      "skill": "React",
+      "video_id": "bMknfKXIFA8"
+    },
+    {
+      "skill": "Docker",
+      "video_id": "fqMOX6JJhGo"
+    },
+    {
+      "skill": "Git",
+      "video_id": "RGOj5yH7evk"
+    },
+    {
+      "skill": "DSA",
+      "video_id": "RBSGKlAvoiM"
+    },
+    {
+      "skill": "Algorithms",
+      "video_id": "RBSGKlAvoiM"
+    }
+  ],
+  "_recommended_readme": "'recommended' maps a skill to extra links shown as 'Recommended' on every course with that skill, on ANY platform. The course's own platform link stays primary. Order = display order (UI shows the first 4). status: ok = confirmed, unchecked = flagged in the source list (warning), docs = official documentation page. 'ref' = number in the source list of 41 links.",
+  "recommended": {
+    "Python": [
+      {
+        "title": "Programming in Python",
+        "provider": "Meta · Coursera",
+        "type": "course",
+        "status": "ok",
+        "url": "https://www.coursera.org/learn/programming-in-python",
+        "ref": 1
+      },
+      {
+        "title": "Python for Data Science, AI & Development",
+        "provider": "IBM · Coursera",
+        "type": "course",
+        "status": "ok",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "ref": 3
+      },
+      {
+        "title": "Learn Python, full course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "unchecked",
+        "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+        "ref": 2
+      }
+    ],
+    "Pandas": [
+      {
+        "title": "10 minutes to pandas",
+        "provider": "pandas docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+        "ref": 4
+      }
+    ],
+    "Data Analysis": [
+      {
+        "title": "10 minutes to pandas",
+        "provider": "pandas docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+        "ref": 4
+      },
+      {
+        "title": "Python for Data Science, AI & Development",
+        "provider": "IBM · Coursera",
+        "type": "course",
+        "status": "ok",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "ref": 3
+      }
+    ],
+    "React": [
+      {
+        "title": "React Basics",
+        "provider": "Meta · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/react-basics",
+        "ref": 7
+      },
+      {
+        "title": "React quick start",
+        "provider": "react.dev",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://react.dev/learn",
+        "ref": 5
+      },
+      {
+        "title": "React Full Course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "unchecked",
+        "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+        "ref": 6
+      }
+    ],
+    "HTML/CSS": [
+      {
+        "title": "Introduction to Front-End Development",
+        "provider": "Meta · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/introduction-to-front-end-development",
+        "ref": 9
+      },
+      {
+        "title": "HTML & CSS Full Course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "unchecked",
+        "url": "https://www.youtube.com/watch?v=a_iQb1lnAEQ",
+        "ref": 8
+      }
+    ],
+    "API Design": [
+      {
+        "title": "FastAPI official tutorial",
+        "provider": "FastAPI docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://fastapi.tiangolo.com/tutorial/",
+        "ref": 10
+      },
+      {
+        "title": "Python API Development, full course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "ok",
+        "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+        "ref": 14
+      },
+      {
+        "title": "FastAPI OAuth2 with JWT",
+        "provider": "FastAPI docs",
+        "type": "docs",
+        "status": "ok",
+        "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+        "ref": 11
+      },
+      {
+        "title": "Authentication and Authorization with FastAPI",
+        "provider": "Better Stack",
+        "type": "article",
+        "status": "ok",
+        "url": "https://betterstack.com/community/guides/scaling-python/authentication-fastapi/",
+        "ref": 12
+      },
+      {
+        "title": "Creating a token",
+        "provider": "KodeKloud",
+        "type": "article",
+        "status": "ok",
+        "url": "https://notes.kodekloud.com/docs/Python-API-Development-with-FastAPI/Advanced-FastAPI/Creating-A-Token/page",
+        "ref": 13
+      },
+      {
+        "title": "FastAPI testing",
+        "provider": "FastAPI docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+        "ref": 16
+      }
+    ],
+    "REST API": [
+      {
+        "title": "FastAPI official tutorial",
+        "provider": "FastAPI docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://fastapi.tiangolo.com/tutorial/",
+        "ref": 10
+      },
+      {
+        "title": "Python API Development, full course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "ok",
+        "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+        "ref": 14
+      },
+      {
+        "title": "YouTube API with Python tutorial",
+        "provider": "OutlierKit",
+        "type": "article",
+        "status": "ok",
+        "url": "https://outlierkit.com/resources/youtube-api-python/",
+        "ref": 40
+      },
+      {
+        "title": "YouTube Data API Python quickstart",
+        "provider": "Google",
+        "type": "docs",
+        "status": "ok",
+        "url": "https://developers.google.cn/youtube/v3/quickstart/python?authuser=4",
+        "ref": 41
+      }
+    ],
+    "Database Design": [
+      {
+        "title": "FastAPI SQL databases",
+        "provider": "FastAPI docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+        "ref": 15
+      }
+    ],
+    "PostgreSQL": [
+      {
+        "title": "PostgreSQL Full Course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "unchecked",
+        "url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+        "ref": 17
+      }
+    ],
+    "SQL": [
+      {
+        "title": "SQL for Data Science",
+        "provider": "UC Davis · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/sql-for-data-science",
+        "ref": 18
+      },
+      {
+        "title": "PostgreSQL Full Course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "unchecked",
+        "url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+        "ref": 17
+      }
+    ],
+    "Machine Learning": [
+      {
+        "title": "Machine Learning Specialization",
+        "provider": "Andrew Ng · Coursera",
+        "type": "course",
+        "status": "ok",
+        "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+        "ref": 26
+      },
+      {
+        "title": "Intro to Recommender Systems",
+        "provider": "University of Minnesota · Coursera",
+        "type": "course",
+        "status": "ok",
+        "url": "https://www.coursera.org/learn/recommender-systems-introduction",
+        "ref": 24
+      },
+      {
+        "title": "Recommender Systems (collaborative filtering)",
+        "provider": "Sungkyunkwan · Coursera",
+        "type": "course",
+        "status": "ok",
+        "url": "https://www.coursera.org/learn/recommender-systems-ml",
+        "ref": 25
+      },
+      {
+        "title": "Computing cosine similarity",
+        "provider": "ApX ML",
+        "type": "article",
+        "status": "ok",
+        "url": "https://apxml.com/courses/building-ml-recommendation-system/chapter-2-content-based-filtering/computing-cosine-similarity",
+        "ref": 19
+      },
+      {
+        "title": "Cosine similarity explained in Python",
+        "provider": "Bill Chambers",
+        "type": "article",
+        "status": "ok",
+        "url": "https://billchambers.me/articles/cosine-similarity-explained-in-python",
+        "ref": 22
+      },
+      {
+        "title": "Basic content-based recommender with Python code",
+        "provider": "Medium",
+        "type": "article",
+        "status": "ok",
+        "url": "https://yannawut.medium.com/basic-content-based-recommendation-system-with-python-code-be920b412067",
+        "ref": 20
+      },
+      {
+        "title": "Content-based filtering guide",
+        "provider": "StrataScratch",
+        "type": "article",
+        "status": "ok",
+        "url": "https://www.stratascratch.com/blog/step-by-step-guide-to-building-content-based-filtering",
+        "ref": 23
+      },
+      {
+        "title": "Evaluation Metrics for Search and Recommendation Systems",
+        "provider": "Weaviate",
+        "type": "article",
+        "status": "ok",
+        "url": "https://weaviate.io/blog/retrieval-evaluation-metrics",
+        "ref": 28
+      },
+      {
+        "title": "Evaluation Metrics for Recommendation Systems",
+        "provider": "Towards Data Science",
+        "type": "article",
+        "status": "ok",
+        "url": "https://towardsdatascience.com/evaluation-metrics-for-recommendation-systems-an-overview-71290690ecba",
+        "ref": 29
+      },
+      {
+        "title": "Survey of Evaluation Techniques for Recommendation Systems",
+        "provider": "arXiv",
+        "type": "article",
+        "status": "ok",
+        "url": "https://arxiv.org/pdf/2312.16015",
+        "ref": 30
+      }
+    ],
+    "Scikit-learn": [
+      {
+        "title": "Scikit-Learn Course",
+        "provider": "freeCodeCamp · YouTube",
+        "type": "video",
+        "status": "unchecked",
+        "url": "https://www.youtube.com/watch?v=pqNCD_5r0IU",
+        "ref": 27
+      }
+    ],
+    "NLP": [
+      {
+        "title": "TF-IDF recommender lesson",
+        "provider": "DataCamp",
+        "type": "course",
+        "status": "ok",
+        "url": "https://campus.datacamp.com/courses/feature-engineering-for-nlp-in-python/tf-idf-and-similarity-scores?ex=8",
+        "ref": 21
+      },
+      {
+        "title": "Cosine similarity explained in Python",
+        "provider": "Bill Chambers",
+        "type": "article",
+        "status": "ok",
+        "url": "https://billchambers.me/articles/cosine-similarity-explained-in-python",
+        "ref": 22
+      }
+    ],
+    "DSA": [
+      {
+        "title": "Data Structures and Algorithms Specialization",
+        "provider": "UC San Diego · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/specializations/data-structures-algorithms",
+        "ref": 35
+      },
+      {
+        "title": "Algorithms on Graphs",
+        "provider": "UC San Diego · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/algorithms-on-graphs",
+        "ref": 34
+      },
+      {
+        "title": "graphlib TopologicalSorter",
+        "provider": "Python docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://docs.python.org/3/library/graphlib.html",
+        "ref": 31
+      },
+      {
+        "title": "heapq",
+        "provider": "Python docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://docs.python.org/3/library/heapq.html",
+        "ref": 32
+      },
+      {
+        "title": "SciPy sparse matrices",
+        "provider": "SciPy docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://docs.scipy.org/doc/scipy/reference/sparse.html",
+        "ref": 33
+      }
+    ],
+    "Git": [
+      {
+        "title": "Introduction to Git and GitHub",
+        "provider": "Google · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/introduction-git-github",
+        "ref": 37
+      },
+      {
+        "title": "Pro Git book",
+        "provider": "git-scm.com",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://git-scm.com/book/en/v2",
+        "ref": 36
+      }
+    ],
+    "Docker": [
+      {
+        "title": "Containers with Docker, Kubernetes & OpenShift",
+        "provider": "IBM · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift",
+        "ref": 39
+      },
+      {
+        "title": "Get started with Docker",
+        "provider": "Docker docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://docs.docker.com/get-started/",
+        "ref": 38
+      }
+    ],
+    "Kubernetes": [
+      {
+        "title": "Containers with Docker, Kubernetes & OpenShift",
+        "provider": "IBM · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift",
+        "ref": 39
+      }
+    ],
+    "DevOps": [
+      {
+        "title": "Containers with Docker, Kubernetes & OpenShift",
+        "provider": "IBM · Coursera",
+        "type": "course",
+        "status": "unchecked",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift",
+        "ref": 39
+      },
+      {
+        "title": "Get started with Docker",
+        "provider": "Docker docs",
+        "type": "docs",
+        "status": "docs",
+        "url": "https://docs.docker.com/get-started/",
+        "ref": 38
+      }
+    ]
+  }
+}

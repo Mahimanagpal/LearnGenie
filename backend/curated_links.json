@@ -1,0 +1,395 @@
+{
+  "_readme": "Real learning links used by backend/seed_links.py. 'udemy' maps every skill in courses.csv to ONE specific Udemy course. verified=true: from your curated list or confirmed to exist via search. verified=false: course picked from memory - open it once to confirm (python check_udemy_links.py); `python seed.py --verified-only` skips these. YouTube ids are validated via oEmbed at seed time.",
+  "udemy": {
+    "API Design": {
+      "url": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+      "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+      "verified": false
+    },
+    "AWS": {
+      "url": "https://www.udemy.com/course/new-aws-certified-solutions-architect-associate-saa-c03/",
+      "title": "AWS Certified Solutions Architect Associate (SAA-C03)",
+      "verified": true,
+      "source": "user list"
+    },
+    "Android": {
+      "url": "https://www.udemy.com/course/android-kotlin-developer/",
+      "title": "Android Kotlin Developer Course",
+      "verified": false
+    },
+    "Angular": {
+      "url": "https://www.udemy.com/course/the-complete-guide-to-angular-2/",
+      "title": "Angular - The Complete Guide",
+      "verified": true,
+      "source": "user list"
+    },
+    "Apache Spark": {
+      "url": "https://www.udemy.com/course/apache-spark-with-scala-hands-on-with-big-data/",
+      "title": "Apache Spark with Scala - Hands On with Big Data!",
+      "verified": false
+    },
+    "Azure": {
+      "url": "https://www.udemy.com/course/az-900-azure-fundamentals-exam-prep/",
+      "title": "Microsoft Azure Fundamentals (AZ-900)",
+      "verified": false
+    },
+    "Big Data": {
+      "url": "https://www.udemy.com/course/the-ultimate-hands-on-hadoop-tame-your-big-data/",
+      "title": "The Ultimate Hands-On Hadoop - Tame your Big Data!",
+      "verified": false
+    },
+    "Blockchain": {
+      "url": "https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/",
+      "title": "Ethereum and Solidity: The Complete Developer's Guide",
+      "verified": false
+    },
+    "C#": {
+      "url": "https://www.udemy.com/course/csharp-tutorial-for-beginners/",
+      "title": "C# Basics for Beginners: Learn C# Fundamentals by Coding",
+      "verified": false
+    },
+    "C++": {
+      "url": "https://www.udemy.com/course/beginning-c-plus-plus-programming/",
+      "title": "Beginning C++ Programming - From Beginner to Beyond",
+      "verified": false
+    },
+    "CI/CD": {
+      "url": "https://www.udemy.com/course/jenkins-from-zero-to-hero/",
+      "title": "Jenkins From Zero To Hero",
+      "verified": true,
+      "source": "user list"
+    },
+    "Cloud": {
+      "url": "https://www.udemy.com/course/new-aws-certified-solutions-architect-associate-saa-c03/",
+      "title": "AWS Certified Solutions Architect Associate (SAA-C03)",
+      "verified": true,
+      "source": "user list"
+    },
+    "Computer Vision": {
+      "url": "https://www.udemy.com/course/python-for-computer-vision-with-opencv-and-deep-learning/",
+      "title": "Python for Computer Vision with OpenCV and Deep Learning",
+      "verified": false
+    },
+    "DSA": {
+      "url": "https://www.udemy.com/course/algorithms-and-data-structures-in-python/",
+      "title": "Python Data Structures And Algorithms: Practical Course",
+      "verified": true,
+      "source": "user list"
+    },
+    "Data Analysis": {
+      "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "verified": false
+    },
+    "Data Visualization": {
+      "url": "https://www.udemy.com/course/python-data-visualization-matplotlib-seaborn/",
+      "title": "Python Data Visualization: Matplotlib & Seaborn",
+      "verified": true,
+      "source": "user list"
+    },
+    "Database Design": {
+      "url": "https://www.udemy.com/course/complete-sql-databases-bootcamp-zero-to-mastery/",
+      "title": "Complete SQL and Databases Bootcamp",
+      "verified": true
+    },
+    "Deep Learning": {
+      "url": "https://www.udemy.com/course/complete-tensorflow-2-and-keras-deep-learning-bootcamp/",
+      "title": "Complete TensorFlow 2 and Keras Deep Learning Bootcamp",
+      "verified": true,
+      "source": "user list"
+    },
+    "DevOps": {
+      "url": "https://www.udemy.com/course/docker-mastery/",
+      "title": "Docker Mastery: with Kubernetes + Swarm",
+      "verified": false
+    },
+    "Django": {
+      "url": "https://www.udemy.com/course/python-django-the-practical-guide/",
+      "title": "Python Django - The Practical Guide",
+      "verified": true,
+      "source": "user list"
+    },
+    "Docker": {
+      "url": "https://www.udemy.com/course/docker-kubernetes-the-practical-guide/",
+      "title": "Docker & Kubernetes: The Practical Guide",
+      "verified": true,
+      "source": "user list"
+    },
+    "Ethical Hacking": {
+      "url": "https://www.udemy.com/course/learn-ethical-hacking-from-scratch/",
+      "title": "Learn Ethical Hacking From Scratch",
+      "verified": true,
+      "source": "user list"
+    },
+    "Excel": {
+      "url": "https://www.udemy.com/course/microsoft-excel-2013-from-beginner-to-advanced-and-beyond/",
+      "title": "Microsoft Excel - Excel from Beginner to Advanced",
+      "verified": false
+    },
+    "Flask": {
+      "url": "https://www.udemy.com/course/python-and-flask-bootcamp-create-websites-using-flask/",
+      "title": "Python and Flask Framework Complete Course",
+      "verified": false
+    },
+    "Flutter": {
+      "url": "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/",
+      "title": "Flutter & Dart - The Complete Guide",
+      "verified": true,
+      "source": "user list"
+    },
+    "GCP": {
+      "url": "https://www.udemy.com/course/google-cloud-associate-cloud-engineer-exam-prep/",
+      "title": "Google Cloud Associate Cloud Engineer",
+      "verified": false
+    },
+    "Git": {
+      "url": "https://www.udemy.com/course/git-complete/",
+      "title": "Git Complete: The definitive, step-by-step guide to Git",
+      "verified": false
+    },
+    "Go": {
+      "url": "https://www.udemy.com/course/go-the-complete-developers-guide/",
+      "title": "Go: The Complete Developer's Guide (Golang)",
+      "verified": false
+    },
+    "GraphQL": {
+      "url": "https://www.udemy.com/course/graphql-bootcamp/",
+      "title": "The Modern GraphQL Bootcamp",
+      "verified": false
+    },
+    "HTML/CSS": {
+      "url": "https://www.udemy.com/course/the-web-developer-bootcamp/",
+      "title": "The Web Developer Bootcamp",
+      "verified": true,
+      "source": "user list"
+    },
+    "Java": {
+      "url": "https://www.udemy.com/course/java-the-complete-java-developer-course/",
+      "title": "Java Programming Masterclass / The Complete Java Developer Course",
+      "verified": false
+    },
+    "JavaScript": {
+      "url": "https://www.udemy.com/course/the-web-developer-bootcamp/",
+      "title": "The Web Developer Bootcamp",
+      "verified": true,
+      "source": "user list"
+    },
+    "Kotlin": {
+      "url": "https://www.udemy.com/course/kotlin-course/",
+      "title": "Kotlin Course",
+      "verified": false
+    },
+    "Kubernetes": {
+      "url": "https://www.udemy.com/course/docker-kubernetes-the-practical-guide/",
+      "title": "Docker & Kubernetes: The Practical Guide",
+      "verified": true,
+      "source": "user list"
+    },
+    "Linux": {
+      "url": "https://www.udemy.com/course/linux-administration-bootcamp/",
+      "title": "Linux Administration Bootcamp: Go from Beginner to Advanced",
+      "verified": true,
+      "source": "user list"
+    },
+    "Machine Learning": {
+      "url": "https://www.udemy.com/course/machinelearning/",
+      "title": "Machine Learning A-Z: AI, Python & R",
+      "verified": true,
+      "source": "user list"
+    },
+    "Mobile": {
+      "url": "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/",
+      "title": "Flutter & Dart - The Complete Guide",
+      "verified": true,
+      "source": "user list"
+    },
+    "MongoDB": {
+      "url": "https://www.udemy.com/course/the-complete-mongodb-course/",
+      "title": "The Complete MongoDB Course",
+      "verified": true,
+      "source": "user list"
+    },
+    "NLP": {
+      "url": "https://www.udemy.com/course/nlp-natural-language-processing-with-python/",
+      "title": "NLP - Natural Language Processing with Python",
+      "verified": false
+    },
+    "Networking": {
+      "url": "https://www.udemy.com/course/introduction-to-networking-for-complete-beginners/",
+      "title": "Introduction to Networking for Complete Beginners",
+      "verified": false
+    },
+    "NoSQL": {
+      "url": "https://www.udemy.com/course/the-complete-mongodb-course/",
+      "title": "The Complete MongoDB Course",
+      "verified": true,
+      "source": "user list"
+    },
+    "Node.js": {
+      "url": "https://www.udemy.com/course/nodejs-the-complete-guide/",
+      "title": "NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno)",
+      "verified": true,
+      "source": "user list"
+    },
+    "NumPy": {
+      "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "verified": false
+    },
+    "Pandas": {
+      "url": "https://www.udemy.com/course/data-analysis-with-pandas-and-python/",
+      "title": "Data Analysis with Pandas and Python",
+      "verified": false
+    },
+    "PostgreSQL": {
+      "url": "https://www.udemy.com/course/sql-and-postgresql/",
+      "title": "SQL and PostgreSQL: The Complete Developer's Guide",
+      "verified": false
+    },
+    "Power BI": {
+      "url": "https://www.udemy.com/course/microsoft-power-bi-up-running-with-power-bi-desktop/",
+      "title": "Microsoft Power BI - Up & Running With Power BI Desktop",
+      "verified": false
+    },
+    "PyTorch": {
+      "url": "https://www.udemy.com/course/pytorch-for-deep-learning/",
+      "title": "PyTorch for Deep Learning Bootcamp",
+      "verified": false
+    },
+    "Python": {
+      "url": "https://www.udemy.com/course/complete-python-bootcamp/",
+      "title": "The Complete Python Bootcamp From Zero to Hero in Python",
+      "verified": true,
+      "source": "user list"
+    },
+    "REST API": {
+      "url": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+      "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+      "verified": false
+    },
+    "React": {
+      "url": "https://www.udemy.com/course/the-ultimate-react-course/",
+      "title": "The Ultimate React Course: React, Next.js, Redux & More",
+      "verified": true,
+      "source": "user list"
+    },
+    "React Native": {
+      "url": "https://www.udemy.com/course/react-native-the-practical-guide/",
+      "title": "React Native - The Practical Guide",
+      "verified": false
+    },
+    "Rust": {
+      "url": "https://www.udemy.com/course/rust-programming-the-complete-developers-guide/",
+      "title": "Rust Programming: The Complete Developer's Guide",
+      "verified": false
+    },
+    "SQL": {
+      "url": "https://www.udemy.com/course/sql-bootcamp-abdulbari/",
+      "title": "The Complete SQL Bootcamp: From Beginner to Advanced",
+      "verified": true,
+      "source": "user list"
+    },
+    "Scikit-learn": {
+      "url": "https://www.udemy.com/course/machinelearning/",
+      "title": "Machine Learning A-Z: AI, Python & R",
+      "verified": true,
+      "source": "user list"
+    },
+    "Security": {
+      "url": "https://www.udemy.com/course/learn-ethical-hacking-from-scratch/",
+      "title": "Learn Ethical Hacking From Scratch",
+      "verified": true,
+      "source": "user list"
+    },
+    "Statistics": {
+      "url": "https://www.udemy.com/course/statistics-for-data-science-and-business-analysis/",
+      "title": "Statistics for Data Science and Business Analysis",
+      "verified": false
+    },
+    "Swift": {
+      "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+      "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+      "verified": false
+    },
+    "System Design": {
+      "url": "https://www.udemy.com/course/software-architecture-and-design-of-modern-large-scale-systems/",
+      "title": "Software Architecture & Design of Modern Large Scale Systems",
+      "verified": false
+    },
+    "Tableau": {
+      "url": "https://www.udemy.com/course/complete-tableau-bootcamp-dashboards/",
+      "title": "The Complete Tableau Bootcamp for Data Visualization",
+      "verified": true,
+      "source": "user list"
+    },
+    "TensorFlow": {
+      "url": "https://www.udemy.com/course/complete-tensorflow-2-and-keras-deep-learning-bootcamp/",
+      "title": "Complete TensorFlow 2 and Keras Deep Learning Bootcamp",
+      "verified": true,
+      "source": "user list"
+    },
+    "TypeScript": {
+      "url": "https://www.udemy.com/course/understanding-typescript/",
+      "title": "Understanding TypeScript",
+      "verified": false
+    },
+    "UI/UX": {
+      "url": "https://www.udemy.com/course/user-experience-design-essentials-adobe-xd-ui-ux-design/",
+      "title": "User Experience Design Essentials - Adobe XD UI UX Design",
+      "verified": false
+    },
+    "Unity": {
+      "url": "https://www.udemy.com/course/unitycourse2/",
+      "title": "Complete C# Unity Game Developer 2D",
+      "verified": false
+    },
+    "Vue.js": {
+      "url": "https://www.udemy.com/course/vuejs-2-the-complete-guide/",
+      "title": "Vue - The Complete Guide",
+      "verified": false
+    },
+    "iOS": {
+      "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+      "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+      "verified": false
+    }
+  },
+  "youtube": [
+    {
+      "skill": "Python",
+      "video_id": "rfscVS0vtbw"
+    },
+    {
+      "skill": "Python",
+      "video_id": "_uQrJ0TkZlc"
+    },
+    {
+      "skill": "SQL",
+      "video_id": "HXV3zeQKqGY"
+    },
+    {
+      "skill": "JavaScript",
+      "video_id": "jS4aFq5-91M"
+    },
+    {
+      "skill": "React",
+      "video_id": "bMknfKXIFA8"
+    },
+    {
+      "skill": "Docker",
+      "video_id": "fqMOX6JJhGo"
+    },
+    {
+      "skill": "Git",
+      "video_id": "RGOj5yH7evk"
+    },
+    {
+      "skill": "DSA",
+      "video_id": "pkYVOmU3MgA"
+    },
+    {
+      "skill": "Algorithms",
+      "video_id": "pkYVOmU3MgA"
+    }
+  ]
+}

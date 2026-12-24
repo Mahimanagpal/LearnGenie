@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# Env files (never commit real secrets/credentials)
+.env
+!.env.example
+
+# Uploaded PDFs (local disk storage for the shared resource library)
+library_storage/
+
+# OS
+.DS_Store
+Thumbs.db
