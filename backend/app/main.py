@@ -29,7 +29,7 @@ app = FastAPI(
 # CORS: adjust allow_origins for your deployed frontend domain
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # tighten in production, e.g. ["https://your-frontend.app"]
+    allow_origins=["http://localhost:5173", "https://learngenie-website.onrender.com"],  # tighten in production, e.g. ["https://your-frontend.app"]
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
