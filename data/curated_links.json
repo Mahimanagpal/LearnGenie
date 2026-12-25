@@ -359,7 +359,7 @@
     {
       "skill": "DSA",
       "video_id": "RBSGKlAvoiM"
-    },
+    }
   ],
   "_recommended_readme": "'recommended' maps a skill to extra links shown as 'Recommended' on every course with that skill, on ANY platform. The course's own platform link stays primary. Order = display order (UI shows the first 4). status: ok = confirmed, unchecked = flagged in the source list (warning), docs = official documentation page. 'ref' = number in the source list of 41 links.",
   "recommended": {
